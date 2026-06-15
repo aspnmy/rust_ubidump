@@ -1,0 +1,16 @@
+[package]
+name = "ubidump"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+thiserror = "1"
+crc = "3"
+rust-lzo = "0.6"
+flate2 = "1"
+zstd = "0.13"
+hex = "0.4"
+chrono = "0.4"
+byteorder = "1.5"
